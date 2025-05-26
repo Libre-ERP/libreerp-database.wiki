@@ -19,3 +19,4 @@ Here you can find all the information related to the project to understand it an
  **Community:**
 * _Code-of-Conduct_ <-- Rules to participate in this community
 * _Credits_ <-- Credits to the collaborators
+* _FaQ_ <-- Frequently Asked Questions
