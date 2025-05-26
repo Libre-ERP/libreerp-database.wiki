@@ -6,16 +6,16 @@ Here you can find all the information related to the project to understand it an
 
 **Home**
 
- **Contribution/**
-* How-to-Contribute <-- The rules and ways to contribute
-* Code Standards <-- The rules to contribute with code
+ **Contribution:**
+* _How-to-Contribute_ <-- The rules and ways to contribute
+* _Code-Standards_ <-- The rules to contribute with code
 
- **Docs/**
-* Requirements <-- All software needed to run the code
-* Configuration <-- All configuration before running the code
-* Stored-Procedures <-- Documentation of the stored procedures
-* Diagrams <-- Diagrams of the database
+ **Docs:**
+* _Requirements_ <-- All software needed to run the code
+* _Configuration_ <-- All configuration before running the code
+* _Stored-Procedures_ <-- Documentation of the stored procedures
+* _Diagrams_ <-- Diagrams of the database
 
- **Community/**
-* Code of Conduct <-- Rules to participate in this community
-* Credits <-- Credits to the collaborators
+ **Community:**
+* _Code-of-Conduct_ <-- Rules to participate in this community
+* _Credits_ <-- Credits to the collaborators
