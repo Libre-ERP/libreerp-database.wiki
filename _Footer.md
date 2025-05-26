@@ -1,6 +1,6 @@
 ---
 
-[Home](Home) • [Docs](Docs-Installation) • [Contribute](Contribute-Guide) • [Security Policy](Security-Policy)
+[Home](Home) • [Docs](Docs-Installation) • [Contribute](Contribute-Guide)
 
 Have questions or suggestions? [Open an issue](https://github.com/Libre-ERP/libreerp-database/issues)
 
