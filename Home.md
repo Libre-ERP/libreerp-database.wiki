@@ -37,7 +37,7 @@ By isolating database logic in its own repository, we ensure modularity, maintai
 * [_Code-Standards_](Code-Standards) <-- The rules to contribute with code  
 
 **Docs:**
-* [_Requirements_](Requirements) <-- All software needed to run the code  
+* [_Environment-Setup_](Environment-Setup) <-- All software needed to run the code  
 * [_Configuration_](Configuration) <-- All configuration before running the code  
 * [_Stored-Procedures_](Stored-Procedures) <-- Documentation of the stored procedures  
 * [_Diagrams_](Diagrams) <-- Diagrams of the database  
