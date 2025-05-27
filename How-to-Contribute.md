@@ -29,4 +29,11 @@ No pull requests (PRs) should be directed to the `main` branch. All pull request
 
 This branching policy ensures a clean, stable `main` branch and allows for controlled, collaborative development in `develop`.
 
+## Why Contribute?
+
+Participating in this Open Source project provides numerous benefits, especially for those looking to grow professionally or build a strong technical portfolio. Since this is a public and collaborative initiative, every contribution you make—whether code, documentation, design, or planning—is openly visible and permanently recorded in the project's history.
+
+Contributions can serve as tangible proof of your technical skills, problem-solving capabilities, and ability to work within structured development workflows. This makes your participation an excellent reference point for recruiters, hiring managers, and other professionals within the industry.
+
+In addition, active contributors are publicly recognized for their work. This includes acknowledgment within the repository and associated documentation. Being part of this project not only strengthens your portfolio but also offers real-world experience in version control, collaborative development, agile methodologies, and coding best practices—all within the context of a meaningful, community-driven initiative.
 
