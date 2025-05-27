@@ -12,3 +12,21 @@ The first step to participating in this project is reading and understanding all
 
 If you have any questions or suggestions regarding the documentation, please reach out via the designated contact email: brandon.zamora.salazar@outlook.com
 
+
+## Contribution Workflow
+
+The next step is to understand the contribution structure established for this project. If you wish to contribute spontaneously, you may browse the list of open issues and select any issue that is not currently assigned to someone. In that case, you are welcome to fork the repository, resolve the issue, and submit a pull request.
+
+All contributions must comply with the guidelines defined in the **Code Standards** document available in this wiki. This document explains the expectations for each solution, including how it should be structured from beginning to end.
+
+If you are interested in participating as an active contributor to this portfolio project, we invite you to contact the project coordinator via the email provided above. You will then receive more detailed information about joining the project as a team member. Active contributors will be granted access to a dedicated GitHub project board, where all issues will be managed collaboratively using Agile methodology to achieve the defined objectives.
+
+## Branching Rules
+
+Each new feature or issue must be developed in its own dedicated branch. These branches must always be created from the `develop` branch. Creating a branch from `main` is strictly prohibited and will not be accepted under any circumstances.
+
+No pull requests (PRs) should be directed to the `main` branch. All pull requests must target the `develop` branch, where code will be reviewed, tested, and integrated. Once the development cycle is complete and the code has passed all reviews and quality checks, changes will be merged into `main` exclusively by authorized maintainers during a stable release process.
+
+This branching policy ensures a clean, stable `main` branch and allows for controlled, collaborative development in `develop`.
+
+
