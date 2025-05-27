@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **libreerp-database** wiki!
 
 This repository is part of a broader project named **LibreERP**, an open source initiative focused on building a modular, scalable, and community-driven ERP solution.
