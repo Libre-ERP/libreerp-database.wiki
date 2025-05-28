@@ -7,7 +7,6 @@
 
 ### Docs
 - [Environment-Setup](Environment-Setup)
-- [Configuration](Configuration)
 - [Stored-Procedures](Stored-Procedures)
 - [Diagrams](Diagrams)
 
