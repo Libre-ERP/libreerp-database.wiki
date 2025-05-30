@@ -65,7 +65,19 @@ To work with this repository, the following tools must be installed:
 
 ---
 
-## 4. Final Notes
+## 4. Script Execution Order
+
+After cloning the repository, **execute the SQL scripts in the following order** using SSMS or Azure Data Studio:
+
+1. `001_create_tables.sql` – Creates all necessary tables.
+2. `002_create_sp.sql` – Creates all stored procedures.
+3. `003_insert_initial_data.sql` – Inserts initial configuration and required data.
+
+⚠️ Make sure to follow this order to avoid dependency errors.
+
+---
+
+## 5. Final Notes
 
 - Ensure that SQL Server is **running** before attempting to connect with SSMS.
 - You must clone this repository and execute the setup scripts from SSMS or Azure Data Studio.
