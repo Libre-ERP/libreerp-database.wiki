@@ -66,6 +66,5 @@ Gets the available time zones.
 | 50007        | INVALID_CREDENTIALS    |
 | 50008        | INVALID_TYPE  |
 | 50009        | INSUFFICIENT_STOCK|
-
 | (CATCH)      | ERROR_SQL              |
 
