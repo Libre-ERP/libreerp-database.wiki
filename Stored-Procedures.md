@@ -64,5 +64,8 @@ Gets the available time zones.
 | 50005        | EMAIL_ALREADY_EXISTS   |
 | 50006        | TIMEZONE_NOT_FOUND     |
 | 50007        | INVALID_CREDENTIALS    |
+| 50008        | INVALID_TYPE  |
+| 50009        | INSUFFICIENT_STOCK|
+
 | (CATCH)      | ERROR_SQL              |
 
